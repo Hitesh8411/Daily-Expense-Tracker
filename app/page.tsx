@@ -193,7 +193,7 @@ export default function ExpenseTracker() {
         {/* Header */}
         <div className="text-center mb-4 sm:mb-8">
           <h1 className="text-2xl sm:text-3xl font-bold text-gray-800 mb-2">Daily Expense Tracker</h1>
-          <p className="text-sm sm:text-base text-gray-600">Track your daily expenses in Indian Rupees</p>
+          <p className="text-sm sm:text-base text-gray-600">Track your daily expenses Hustle Free</p>
         </div>
 
         {/* Navigation Tabs */}
